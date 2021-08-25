@@ -10,12 +10,12 @@ in this particular order:
 
 1. [Decision Trees Classification](1_Decision_Trees_Classification.ipynb)
 2. [Decision Trees Regression](2_Decision_Trees_Regression.ipynb)
-3. [Decision Trees Recursion](3_Decision_Trees_Recursion_Blogpost.ipynb)
+3. [Decision Trees Recap](3_Decision_Trees_Recap.ipynb)
 
 The first notebook will show you how to implement
 Decision Trees on a classification problem with scikit-learn. 
 In the second notebook, you will use the algorithm on a regression problem.
-In the third notebook you can get a deeper insight into a decision tree algorithm implemented in Python with the help of a blog post.
+In the third notebook you can recap everything you have learnt so far about Decision Trees and get a deeper insight into a decision tree algorithm implemented in Python with the help of a blog post.
 
 ## Objectives
 
