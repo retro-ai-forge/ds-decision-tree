@@ -34,7 +34,7 @@ At the end of the notebooks you should:
 
 Please make sure you have forked the repo and set up a new virtual environment. For this purpose you can use the following commands:
 
-The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute the hands-on ml notebooks.
+The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute the Decision Trees notebooks.
 
 *Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. M1 shizzle.*
 
