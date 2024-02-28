@@ -1,3 +1,5 @@
+[![Shipping files](https://github.com/neuefische/ds-decision-tree/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-decision-tree/actions/workflows/workflow-02.yml)
+
 # Decision Trees
 
 In this repository we learn about the Machine Learning Algorithm
