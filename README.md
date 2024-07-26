@@ -10,13 +10,13 @@ In this repository we learn about the Machine Learning Algorithm
 Please work together as **Pair-Programmers** through all the notebooks
 in this particular order:
 
-1. [Decision Trees Classification](1_Decision_Trees_Classification.ipynb)
-2. [Decision Trees Regression](2_Decision_Trees_Regression.ipynb)
+1. [Decision Trees Regression](1_Decision_Trees_Visualization.ipynb)
+2. [Decision Trees Classification](2_Decision_Trees_Classification.ipynb)
 3. [Decision Trees Recap](3_Decision_Trees_Recap.ipynb)
 
 The first notebook will show you how to implement
-Decision Trees on a classification problem with scikit-learn. 
-In the second notebook, you will use the algorithm on a regression problem.
+Decision Trees on a regression problem with scikit-learn. 
+In the second notebook, you will use the algorithm on a classification problem.
 In the third notebook you can recap everything you have learnt so far about Decision Trees and get a deeper insight into a decision tree algorithm implemented in Python with the help of a blog post.
 
 ## Objectives
@@ -30,7 +30,7 @@ At the end of the notebooks you should:
 - know of the Advantages and Disadvantages of Decision Trees.
 - be able to understand typical Terminology (node, stump, leaf, threshold).
 - have gotten a small recap on how to write and document functions (regarding length and using doc strings)
-- have seen the typical structure of a python script (using functions, calling them in main function at the end)
+- have gotten a recap on the different steps during a ML project.
 
 ## Set up your Environment
 
@@ -81,3 +81,11 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     ```Bash
     python.exe -m pip install --upgrade pip
     ```
+
+## Data
+
+The dataset for the notebook is stored in the `data.zip` folder. To unzip the data folder directly in the terminal run
+
+```sh
+unzip data.zip
+```
