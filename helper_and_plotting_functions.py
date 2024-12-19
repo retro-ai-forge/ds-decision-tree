@@ -435,13 +435,13 @@ def plot_race_frequency(train_df, test_df, race_col="race_description"):
         train_df[race_col]
         .value_counts()
         .reset_index()
-        .rename(columns={"index": "Race", race_col: "Frequency"})
+        .rename(columns={race_col: "Race", "count": "Frequency"}) 
     )
     test_race_freq = (
         test_df[race_col]
         .value_counts()
         .reset_index()
-        .rename(columns={"index": "Race", race_col: "Frequency"})
+        .rename(columns={race_col: "Race", "count": "Frequency"}) 
     )
     train_race_freq = train_race_freq.sort_values(
         by="Frequency", ascending=False
